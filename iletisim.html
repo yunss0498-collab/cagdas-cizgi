@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>İletişim | Çağdaş Çizgi Eğitim Kurumları</title>
+  <meta name="description" content="Çağdaş Çizgi Eğitim Kurumları iletişim bilgileri, adres ve bilgi formu.">
+  <meta name="theme-color" content="#120748">
+  <meta property="og:title" content="İletişim | Çağdaş Çizgi Eğitim Kurumları">
+  <meta property="og:description" content="Çağdaş Çizgi Eğitim Kurumları iletişim bilgileri, adres ve bilgi formu.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/img/og-gorsel.jpg">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body data-page="iletisim">
+<!-- Üst menü ve footer assets/js/site.js içinden gelir; iletişim bilgileri de orada. -->
+<script src="assets/js/site.js"></script>
+
+<main id="icerik">
+  <section class="chero">
+    <div class="wm" aria-hidden="true">İLETİŞİM</div>
+    <div class="container">
+      <nav class="crumbs" aria-label="Sayfa yolu"><a href="index.html">Ana Sayfa</a><span aria-hidden="true">/</span><span>İletişim</span></nav>
+      <h1>Merhaba!<br><span>Bize Ulaşın</span></h1>
+      <!-- Bilgiler assets/js/site.js içinden gelir. E-posta şimdilik yok; boşken bu kutu kendiliğinden gizlenir -->
+      <div class="infos">
+        <div class="info"><h4><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg> Adres</h4><p data-site="adres"></p></div>
+        <div class="info"><h4><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg> Telefon</h4><a data-site-href="telefon"><span data-site="telefon"></span></a><a data-site-href="whatsapp">WhatsApp: <span data-site="whatsappYazi"></span></a></div>
+        <div class="info"><h4><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg> E-posta</h4><a data-site-href="eposta"><span data-site="eposta"></span></a></div>
+        <div class="info"><h4><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg> Çalışma Saatleri</h4><p data-site="saatler"></p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact contact--page">
+    <div class="container"><div class="contact__in">
+      <aside class="contact__side reveal">
+        <h2>Hedefinize ulaşmak için hazır mısınız?</h2>
+        <p class="contact__sub">Formu doldurun, eğitim danışmanımız sizi arasın.</p>
+        <div class="side-stats" data-stats></div>
+      </aside>
+      <div class="contact__form reveal">
+        <p class="eyebrow">Bilgi Formu</p>
+        <h2>Bize Yazın</h2>
+        <!-- EKSİK: Form gönderim adresi assets/js/site.js içindeki formAdresi alanına yazılır; boşken veri gönderilmez. -->
+        <form data-lead novalidate>
+          <label class="field"><span>Ad Soyad</span><input type="text" name="ad" autocomplete="name" required></label>
+          <label class="field"><span>Telefon</span><input type="tel" name="telefon" autocomplete="tel" inputmode="tel" placeholder="05__ ___ __ __" required></label>
+          <label class="field"><span>E-posta <em>(isteğe bağlı)</em></span><input type="email" name="eposta" autocomplete="email"></label>
+          <label class="field"><span>İlgilendiğiniz Eğitim</span><select name="egitim" data-programs required></select></label>
+          <label class="field"><span>Mesajınız <em>(isteğe bağlı)</em></span><textarea name="mesaj" placeholder="Size nasıl yardımcı olabiliriz?"></textarea></label>
+          <label class="check"><input type="checkbox" name="kvkk" required><span><a href="aydinlatma-metni.html">Kişisel Verilerin Korunması Aydınlatma Metni</a>'ni okudum ve anladım.</span></label>
+          <button class="btn btn--dark btn--block" type="submit">Gönder</button>
+          <p class="form__msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- Harita assets/js/site.js içindeki "harita" adresinden gelir (adresten üretildi; iğnenin yeri doğrulandı) -->
+  <div class="map is-missing" id="map" data-ph="Google Haritalar konumu eklenecek"></div>
+</main>
+
+<div id="site-footer"></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
